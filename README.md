@@ -36,6 +36,14 @@ ORCID: [0009-0003-1021-685X](https://orcid.org/0009-0003-1021-685X)
 3. **Transition-Sensitive RANS Modelling of Boundary-Layer Separation on NACA 4-Digit Airfoils at Low Reynolds Number** — validated 2D study with k-ω SST and Re<sub>t</sub> closures. [DOI: 10.6084/m9.figshare.35011558.v1](https://doi.org/10.6084/m9.figshare.35011558.v1)
 4. **Layer-Wise Attention Head Redundancy and Sensitivity Geometry in Sub-Billion Language Models** — empirical pruning & hardware-profiling benchmark across 7 sub-billion models (GPT-2, OPT, Pythia, SmolLM, Qwen2.5); Taylor/Fisher sensitivity, surgery-equivalent head excision, KV-cache accounting. Code & raw telemetry: [slm-head-redundancy-benchmark](https://github.com/MD-Mushfiqur123/slm-head-redundancy-benchmark). [DOI: 10.6084/m9.figshare.35085436.v1](https://doi.org/10.6084/m9.figshare.35085436.v1)
 
+### 🎓 Programs & Competitions (2026–27 season)
+
+| Program / Competition | Entry | Status |
+|---|---|---|
+| Non-Trivial **Research Foundations Program** (application incl. puzzle & reasoning stages) | — | ✅ Application completed · decision expected early Jan 2027 |
+| **IEOx Essay Challenge 2026/27** (International Economics Olympiad) — climate economics essay with a Bangladesh RMG/CBAM case study | Serial `ESC264661` | 🕐 Submitted · Top 40 announced Dec 25–31 |
+| **The Genesis STEM Prize 2026** (Genesis Gazette) — *The Science Narrative*: "When Simpler Wins: What 56,637 Experiments Taught Us About AI Drug Discovery", a feature article based on my own preprint #1 | Category 1 | 🕐 Submitted · winners Jan 1, 2027 |
+
 ### 🚀 Flagship Project
 
 **[.MIF — Mushfiqur Image Format](https://github.com/MD-Mushfiqur123/mif-image-format)**
