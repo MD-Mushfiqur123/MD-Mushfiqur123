@@ -49,10 +49,6 @@ focus:
   dataset   : "Building the World's Largest Bangla LLM Dataset (Craftly Corpus)"
   research  :
     - ".MIF (Mushfiqur Image Format v2.0) — Bit-Perfect C99 Codec & libmif.h"
-    - "Aether Photos Vault — Infinite Cloud Video-Encoded Photo Stream (YouTube CRF 26 Resistant)"
-    - "Dataset Collector — Swiss Minimalist Scientific Distillation Forge"
-    - "M-2LRF (2-bit Dual-Basis Low-Rank Residual Factorization)"
-    - "DESI DR2 & JWST Cosmological Monograph (Dark Energy Equation of State)"
     - "Shadow-Omni: Multimodal vision-speech-text stream reasoning"
     - "Aero-Propulsion telemetry physics simulations"
 
@@ -123,10 +119,7 @@ impact:
 | :--- | :--- | :---: |
 | 🧬 **[MEG-BAR Preprint](https://github.com)** | **Ligand Fingerprints vs. Protein Foundation Models:** Controlled multi-seed audit on 56,637 measured ChEMBL records across 11 human receptors with ESM-2 650M, wrong-pocket controls, and temporal splits. | [DOI: 10.6084/m9.figshare.35002837](https://doi.org) |
 | 🖼️ **[mif-image-format](https://github.com/MD-Mushfiqur123/mif-image-format)** | **Mushfiqur Image Format (.MIF v2.0):** Single-header C99 codec (`libmif.h`), scanline spatial residual predictors (Sub, Up, Avg, Paeth), 100% bit-perfect CRC-32 & SHA-256 verified, beats PNG on flat art. | `v2.0.0` • C99 / Python |
-| 📸 **[aether-photos-vault](https://github.com/MD-Mushfiqur123/aether-photos-vault)** | **Infinite YouTube Binary Photo Vault:** Converts photo batches into 1080p MP4 optical streams with center-pixel sampling. Immune to YouTube CRF 26 compression with 100% bit-perfect recovery. | `v1.0.0` • Video Codec |
-| 🔬 **[dataset-collector](https://github.com/MD-Mushfiqur123/dataset-collector)** | **Scientific Bengali Dataset Distillation Forge:** Swiss Minimalist architecture, 1-Paste intelligent auto-split, 83% Jaccard duplicate gatekeeper, 1 GB buffer watchdog, 1-click Codespaces & Colab runners. | `v1.0.0` • OWASP 6/6 Pass |
-| 👑 **[m2lrf](https://github.com/MD-Mushfiqur123/m2lrf)** | **M-2LRF Silicon Architecture:** Multi-rate low-rank factorization & 2-bit dual-basis ternary quantization engine eliminating multiplier hardware overhead. | Verified Engine |
-| 🔭 **[Cosmology Monograph](https://github.com/MD-Mushfiqur123/DESI-DR2-JWST-Cosmology-Monograph)** | **The Architecture of the Cosmos:** 48-page theoretical and observational monograph analyzing dynamical dark energy equation of state ($w_0, w_a$) and $H_0$ tensions from DESI DR2 BAO & JWST. | 48-Page Monograph |
+
 
 </div>
 
