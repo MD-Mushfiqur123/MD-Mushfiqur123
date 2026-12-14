@@ -27,6 +27,14 @@ interests :
   - "Competitive programming"
 ```
 
+### 📚 Research Preprints (figshare · single-author)
+
+ORCID: [0009-0003-1021-685X](https://orcid.org/0009-0003-1021-685X)
+
+1. **Ligand Fingerprints, Not Expert Routing or Pocket Conditioning, Drive Cross-Family Affinity Prediction in Protein Foundation Models** — controlled study on 56,637 measured ChEMBL records (ESM-2 650M embeddings, Morgan fingerprint baselines, scaffold-disjoint & temporal splits). [DOI: 10.6084/m9.figshare.35002837.v1](https://doi.org/10.6084/m9.figshare.35002837.v1)
+2. **Three-Dimensional Pocket Geometry Does Not Beat Its Controls: A Measured Test of Structural Grounding for Protein Foundation Model Affinity Prediction on 41,271 ChEMBL Pairs** — pre-registered study. [DOI: 10.6084/m9.figshare.35010655.v1](https://doi.org/10.6084/m9.figshare.35010655.v1)
+3. **Transition-Sensitive RANS Modelling of Boundary-Layer Separation on NACA 4-Digit Airfoils at Low Reynolds Number** — validated 2D study with k-ω SST and Re<sub>t</sub> closures. [DOI: 10.6084/m9.figshare.35011558.v1](https://doi.org/10.6084/m9.figshare.35011558.v1)
+
 ### 🚀 Flagship Project
 
 **[.MIF — Mushfiqur Image Format](https://github.com/MD-Mushfiqur123/mif-image-format)**
