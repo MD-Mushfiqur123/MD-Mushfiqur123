@@ -117,6 +117,7 @@ impact:
 
 | Project / Monograph | Domain & Core Innovation | Architecture & Proof |
 | :--- | :--- | :---: |
+| 🧬 **[MEG-BAR Preprint](https://figshare.com/articles/preprint/Ligand_Fingerprints_Not_Expert_Routing_or_Pocket_Conditioning_Drive_Cross-Family_Affinity_Prediction_in_Protein_Foundation_Models_A_Controlled_Study_on_56_637_Measured_ChEMBL_Records/35002837)** | **Ligand Fingerprints vs. Protein Foundation Models:** Controlled multi-seed audit on 56,637 measured ChEMBL records across 11 human receptors with ESM-2 650M, wrong-pocket controls, and temporal splits. | [DOI: 10.6084/m9.figshare.35002837.v1](https://doi.org/10.6084/m9.figshare.35002837.v1) |
 | 🖼️ **[mif-image-format](https://github.com/MD-Mushfiqur123/mif-image-format)** | **Mushfiqur Image Format (.MIF v2.0):** Single-header C99 codec (`libmif.h`), scanline spatial residual predictors (Sub, Up, Avg, Paeth), 100% bit-perfect CRC-32 & SHA-256 verified, beats PNG on flat art. | `v2.0.0` • C99 / Python |
 
 
