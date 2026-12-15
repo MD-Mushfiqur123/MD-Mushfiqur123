@@ -32,6 +32,12 @@ Call lists: **data science, science, technology, social sciences** — this pape
 6. Choose the **online presentation** track unless a free travel/funding path appears.
 7. Save the EasyChair confirmation as proof.
 
+## Attendance decision (pending)
+
+- Submit now, choose the **online presentation** track ($0).
+- After acceptance (~March), decide with family whether to attend in person in Hanoi — travel + visa + stay would cost roughly BDT 40,000–70,000. Only go if the family confirms the budget.
+- Before paying any registration fee (either track), email the organizers asking for a fee waiver for a Bangladeshi student. No payment without a confirmed free path.
+
 ## Why this matters for the CV
 
 Conference presentation is a separate proof type from journal publication: "Presented at CIRCH 2027 (Concordia International Research Conference, Hanoi)" reads as verified academic activity for university applications.
