@@ -31,3 +31,11 @@ Source: oxford-research.uk.com/essay-competition (full rules page fetched)
 - 2 Jan: SUBMIT
 - 10 Jan: shortlist results
 - 17 Jan: virtual award ceremony
+
+## ✅ SUBMITTED — 15 December 2026
+
+- Registration: confirmed (Participant ID: X5ZayRV, welcome email from OCAR received)
+- Essay submission: confirmed ("Your 2027 TOEP essay has been received", email from Tyler, Director OCAR, with PDF copy attached)
+- Shortlist results: 10 January 2027 (UK Time)
+- Award ceremony: 17 January 2027 (virtual)
+- Status: COMPLETE — nothing further required from the author
