@@ -12,8 +12,15 @@ Target: **Original Research** article · Journal of Emerging Investigators alter
 
 ## Submission steps
 
-1. Open https://www.youthstem2030.org/ysm-submit → read the **Original Research Submission Guide** fully.
-2. Open the submission form at the end of the guide.
+> **Where to submit:** https://www.youthstem2030.org/ysm-submit → scroll to the bottom → click the **"Submit Now"** button.
+> Read the guide first: https://www.youthstem2030.org/ysm-submit/original-research
+>
+> **Two routes:**
+> 1. **Original Research** ($30 fee or bursary) — submitted via **cohort windows** (they open submissions several times a year). Check "Upcoming Cohorts" on the submit page; if no cohort is open right now, use route 2 immediately and this one when a cohort opens.
+> 2. **Science Communication article** (Feature/Perspective style) — YSM's homepage states SciComm submissions are currently **open**. Free, no cohort. Your Genesis article "When Simpler Wins" can be adapted for this track.
+
+1. Read the **Original Research Submission Guide** fully (abstract must be **< 250 words** — use the short abstract from `abstract-and-metadata.md`).
+2. Format references in **IEEE** (see `ieee-references.md`).
 3. Fill in:
    - **Title / Abstract / Keywords / Author**: copy from `abstract-and-metadata.md`
    - **Manuscript**: the figshare PDF above
