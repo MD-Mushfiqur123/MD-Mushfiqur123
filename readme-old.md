@@ -1,3 +1,5 @@
+> 🏆 **The Genesis STEM Prize 2026 — Second Place Winner** (*Category I: The Science Narrative*, Genesis Gazette Issue 4 · $15 Prize) — *"When Simpler Wins: What 56,637 Experiments Taught Us About AI Drug Discovery"*
+
 <div align="center">
 
 <picture>
