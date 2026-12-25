@@ -42,7 +42,7 @@ ORCID: [0009-0003-1021-685X](https://orcid.org/0009-0003-1021-685X)
 |---|---|---|
 | Non-Trivial **Research Foundations Program** (application incl. puzzle & reasoning stages) | — | ✅ Application completed · decision expected early Jan 2027 |
 | **IEOx Essay Challenge 2026/27** (International Economics Olympiad) — climate economics essay with a Bangladesh RMG/CBAM case study | Serial `ESC264661` | 🕐 Submitted · Top 40 announced Dec 25–31 |
-| **The Genesis STEM Prize 2026** (Genesis Gazette) — *The Science Narrative*: "When Simpler Wins: What 56,637 Experiments Taught Us About AI Drug Discovery", a feature article based on my own preprint #1 | Category 1 | 🕐 Submitted · winners Jan 1, 2027 |
+| **The Genesis STEM Prize 2026** (Genesis Gazette) — *The Science Narrative*: "When Simpler Wins: What 56,637 Experiments Taught Us About AI Drug Discovery", a feature article based on my own preprint #1 | Category 1 | 🏆 **Second Place Winner** ($15 Prize · Issue 4) |
 
 ### 🚀 Flagship Project
 
@@ -65,6 +65,7 @@ Merged PRs into open-source projects including
 
 | Certificate | Issuer |
 |---|---|
+| **The Genesis STEM Prize 2026 — Second Place** (*Category I: The Science Narrative*) | Genesis Gazette |
 | [CS50x — Intro to Computer Science](https://cs50.harvard.edu/certificates/9fde6ff7-e81e-4c04-89cf-735b736004dd) | Harvard University |
 | [CS50AI — AI with Python](https://cs50.harvard.edu/certificates/6d46d2bc-3bfa-418d-9623-9378ed43dbfa) | Harvard University |
 | [CS50P — Programming with Python](https://cs50.harvard.edu/certificates/e2666653-f57a-48ff-bfef-a32c3b5eca04) | Harvard University |
