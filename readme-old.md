@@ -1,9 +1,3 @@
-> 🏆 **The Genesis STEM Prize 2026 — Second Place Winner** (*Category I: The Science Narrative*, Genesis Gazette Issue 4 · $15 Prize) — *"When Simpler Wins: What 56,637 Experiments Taught Us About AI Drug Discovery"*
-
-<img src="genesis_stem_prize_2026.png" width="420" alt="Genesis STEM Prize 2026 Second Place Certificate" />
-
-
-
 <div align="center">
 
 <picture>
@@ -284,6 +278,14 @@ impact:
 ---
 
 ## 🎓 Verified Certifications & Credentials
+
+### 🏆 The Genesis STEM Prize 2026 — Second Place Winner
+
+<div align="center">
+  <img src="genesis_stem_prize_2026.png" width="55%" style="border-radius:12px;border:1px solid #30363d;" alt="Genesis STEM Prize 2026 Second Place Certificate" />
+  <br/>
+  <sub><b>Category I: The Science Narrative</b> · Genesis Gazette Issue 4 · $15 Prize · <i>"When Simpler Wins: What 56,637 Experiments Taught Us About AI Drug Discovery"</i></sub>
+</div>
 
 ### 🚀 NASA Space Apps Challenge 2026 — Global Honors
 
