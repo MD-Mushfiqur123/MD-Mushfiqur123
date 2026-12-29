@@ -1174,3 +1174,24 @@ impact:
 
 </div>
 
+
+---
+
+## Verified Research & Mathematical Records (Updated 29 Dec 2026)
+
+### Mathematical & Coding-Theory Lower/Upper Bounds (With Independent Verifiers)
+- **OEIS A288583(10) = 76** (Exact value proven via OR-Tools CP-SAT; j=75 UNSAT, j=76..115 SAT) — [weak-sidon-hunt](https://github.com/MD-Mushfiqur123/weak-sidon-hunt) (A288583(11) narrowed to 82..96)
+- **La Jolla Covering Designs (3 Verified Upper-Bound Improvements):** [covering-design-records](https://github.com/MD-Mushfiqur123/covering-design-records)
+  - C(82, 19, 2): 25 -> 24 (low_bd = 22)
+  - C(32, 19, 3): 11 -> 10 (low_bd = 9)
+  - C(56, 13, 2): 25 -> 24 (low_bd = 22)
+- **Binary & Ternary Indel / Constant-Weight Codes:**
+  - D_2(12, 3) = 482 (+33.9% over 360) — [d2-12-3-482](https://github.com/MD-Mushfiqur123/d2-12-3-482) (DOI: 10.5281/zenodo.25410859)
+  - A_3(10, 3, 7) >= 1,218 (+26.88% over 960; certified A_3(6,3,3)=18, upper 1,722)
+  - A_3(8, 3, 5) >= 174, D_3(10, 5) >= 195, D_3(5, 3) >= 30
+
+### Recent Preprints, Journal Submissions & Awards (Dec 2026)
+- **PS-11 Dengue NS2B-NS3 Allosteric Lead:** Figshare DOI 10.6084/m9.figshare.35508850 · [ps11-dengue-allosteric-lead](https://github.com/MD-Mushfiqur123/ps11-dengue-allosteric-lead) · Submitted to *Journal of Biomolecular Structure and Dynamics* (Taylor & Francis)
+- **NCD-Entropy Bacterial Phylogeny:** Figshare DOI 10.6084/m9.figshare.35509774 · [ncd-entropy-phylogeny](https://github.com/MD-Mushfiqur123/ncd-entropy-phylogeny) · Submitted to *NHSJS*
+- **DNA Indel Biocodes & GRN Async Control:** Figshare DOIs 10.6084/m9.figshare.35454283, 10.6084/m9.figshare.35460334
+- **Genesis STEM Prize 2026 (2nd Place)** & **NASA Space Apps Challenge 2026 (Galactic Problem Solver)**
